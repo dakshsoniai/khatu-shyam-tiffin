@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Khatu Shyam Tiffin Service | Homemade Food</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            Khatu Shyam
+            <span>Tiffin Service</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Our Thali</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">FRESH • HOMEMADE • DELICIOUS</span>
+
+            <h1>
+                Ghar Jaisa Khana,
+                <span>Har Din!</span>
+            </h1>
+
+            <p>
+                Enjoy fresh and delicious homemade food
+                delivered with love to your doorstep.
+            </p>
+
+            <div class="hero-price">
+                <span>Starting at</span>
+                <h2>₹110 <small>/ plate</small></h2>
+            </div>
+
+            <a href="#order" class="btn">
+                Order Your Thali →
+            </a>
+
+            <p class="hero-note">
+                Freshly prepared homemade meals ❤️
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="hero-thali.jpg.jpeg" alt="Khatu Shyam Special Thali">
+            <div class="image-label">
+                <strong>₹110</strong>
+                <span>Special Thali</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT / THALI SECTION -->
+    <section class="about" id="about">
+
+        <div class="section-heading">
+            <span class="tag">OUR SPECIAL MEAL</span>
+            <h2>One Plate, Full Satisfaction!</h2>
+            <p>Simple, tasty and homemade food.</p>
+        </div>
+
+        <div class="meal-card">
+
+            <div class="meal-image">
+                <img src="thali.jpg.png" alt="Special Homemade Thali">
+            </div>
+
+            <div class="meal-details">
+
+                <h2>Our Special Thali</h2>
+
+                <p class="meal-description">
+                    A complete homemade meal prepared
+                    with care and love.
+                </p>
+
+                <div class="food-list">
+                    <div>🥘 2 Sabji</div>
+                    <div>🫓 4 Roti</div>
+                    <div>🍚 Chawal</div>
+                    <div>🥒 Aachar</div>
+                    <div>🥗 Fresh Salad</div>
+                </div>
+
+                <h2 class="meal-price">₹110 <small>/ Plate</small></h2>
+
+                <a href="#order" class="btn">
+                    Order Now →
+                </a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="features">
+
+        <div class="section-heading">
+            <span class="tag">WHY CHOOSE US</span>
+            <h2>Food Made With Care</h2>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>Homemade Food</h3>
+                <p>Enjoy the taste of home-cooked meals.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🥗</div>
+                <h3>Fresh Meals</h3>
+                <p>Freshly prepared food for your meal.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Affordable Price</h3>
+                <p>A complete meal for just ₹110.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ORDER SECTION -->
+    <section class="order-section" id="order">
+
+        <div class="section-heading">
+            <span class="tag">PLACE YOUR ORDER</span>
+            <h2>Hungry? Order Now!</h2>
+            <p>Fill in your details to order your special thali.</p>
+        </div>
+
+        <form id="orderForm" class="order-form">
+
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="phone">Mobile Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <label for="address">Delivery Address</label>
+            <textarea
+                id="address"
+                placeholder="Enter your complete address"
+                required
+            ></textarea>
+
+            <label for="quantity">Number of Plates</label>
+            <input
+                type="number"
+                id="quantity"
+                min="1"
+                step="1"
+                value="1"
+                required
+            >
+
+            <div class="total-box">
+                <span>Total Amount</span>
+                <h2>₹<span id="total">110</span></h2>
+            </div>
+
+            <button type="submit" class="order-btn">
+                Order on WhatsApp →
+            </button>
+
+            <p class="form-note">
+                Your order details will open in WhatsApp.
+            </p>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Khatu Shyam Tiffin Service</h2>
+
+        <p>Ghar Jaisa Khana, Har Din!</p>
+
+        <p>Special Homemade Thali – ₹110</p>
+
+        <a href="#home">Back to Top ↑</a>
+
+        <p class="copyright">
+            © 2026 Khatu Shyam Tiffin Service.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
