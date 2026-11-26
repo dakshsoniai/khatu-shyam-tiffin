@@ -53,7 +53,7 @@ Total Amount: Rs. ${amount}
 
 Please confirm my order.`;
 
-    const whatsappNumber = "8851146563";
+    const whatsappNumber = "918851146563";
 
     const whatsappURL =
         "https://wa.me/" + whatsappNumber +
